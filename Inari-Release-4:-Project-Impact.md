@@ -11,3 +11,4 @@ Inari is a 2D hack-and-slash platformer created as a capstone project by student
 [2]:https://user-images.githubusercontent.com/72125709/221752997-86c0505c-9f68-46b1-8329-45e452a8a581.mp4
 
 This video shows what happens when the player's inventory is empty and they pick up an item: the item is automatically set to the player's quickslot. Prior to this, there was no quickslot and the player would have to open the inventory and [manually select](https://user-images.githubusercontent.com/72125709/203905429-f3335670-1ff0-4e04-a12b-650718960068.mp4) the item to heal up. This ended up being detrimental to the game, as opening up their inventory every time to heal really takes players out of the experience. 
+Another option was to just have the items heal the player upon contact, which is how it was for the first release, but I felt that that wouldn't work as well as they would be useless if the player found them with full health, or even with 1 HP missing. 
