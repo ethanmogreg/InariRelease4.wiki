@@ -25,6 +25,11 @@ Another option was to just have the items heal the player upon contact, which is
 
 I felt that the level design of the game was rather limited, since there wasn't a whole lot that could be done besides enemy placements and platforms. I wanted to add a hazard of some sort, and the one that made the most sense was fire. We've decided we don't want the level design to be too punishing for players with things like death pits or hazards that instantly kills the player. The fire fits that, as shown in the video with the player quickly recovering after falling in. It makes sense to have as a hazard as the enemies (which are yōkai) are setting fire to a human village. The fire also puts a higher emphasis on platforming sections, since the entire ground can be made unsafe, which sets it apart from the previous levels where the ground is safe all the way through meaning there was no risk to failing platforming sections.
 
+## Replacing Attack Upgrade to Dash Upgrade
+
+[![Video][5]][6]
+
+[5]:https://user-images.githubusercontent.com/72125709/222022883-c7fd8de4-5951-406f-a64e-6da55198884f.png
 
 
-
+[6]:https://user-images.githubusercontent.com/72125709/222023174-fa4aaa17-d9da-4a89-879b-e0ef158177c4.mp4
