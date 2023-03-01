@@ -23,6 +23,7 @@ Another option was to just have the items heal the player upon contact, which is
 
 [4]:https://user-images.githubusercontent.com/72125709/222016625-3c5f9c93-3813-48cd-bfce-4912fe98e189.mp4
 
+I felt that the level design of the game was rather limited, since there wasn't a whole lot that could be done besides enemy placements and platforms. I wanted to add a hazard of some sort, and the one that made the most sense was fire. We've decided we don't want the level design to be too punishing for players with things like death pits or hazards that instantly kills the player. The fire fits that, as shown in the video with the player quickly recovering after falling in. It also makes sense to have as a hazard as the enemies (which are yōkai) are setting fire to a human village. The fire also puts a higher emphasis on platforming sections, since the entire ground can be made unsafe, which sets it apart from the previous levels where the ground is safe all the way through.
 
 
 
