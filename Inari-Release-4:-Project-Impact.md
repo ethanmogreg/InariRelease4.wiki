@@ -16,12 +16,12 @@ Another option was to just have the items heal the player upon contact, which is
 
 ## Fire Hazard
 
-[![Video][1]][2]
+[![Video][3]][4]
 
-[1]:https://user-images.githubusercontent.com/72125709/222011525-45a9bc7d-e7ed-4580-a79d-fa6051a6dcab.png
+[3]:https://user-images.githubusercontent.com/72125709/222011525-45a9bc7d-e7ed-4580-a79d-fa6051a6dcab.png
 
 
-[2]:https://user-images.githubusercontent.com/72125709/222016625-3c5f9c93-3813-48cd-bfce-4912fe98e189.mp4
+[4]:https://user-images.githubusercontent.com/72125709/222016625-3c5f9c93-3813-48cd-bfce-4912fe98e189.mp4
 
 
 
