@@ -33,3 +33,5 @@ I felt that the level design of the game was rather limited, since there wasn't 
 
 
 [6]:https://user-images.githubusercontent.com/72125709/222023174-fa4aaa17-d9da-4a89-879b-e0ef158177c4.mp4
+
+Originally, the player could choose three stats to upgrade: attack, HP and energy. However, the attack upgrade conflicted with the combo system of the game, as leveling up attack would directly lead to shorter combos. Shorter combos also leads to the player potentially getting a worse grade at the end of the level (ranging from C to S), so the attack upgrade ended up causing balancing issues and made the combat feel less satisfying as longer combos couldn't be pulled off.
