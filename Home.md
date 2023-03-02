@@ -1,1 +1,1 @@
-Welcome to the Inari Release 2 wiki! This shows my work on release 4 for my team project "Inari."
+Welcome to the Inari Release 4 wiki! This shows my work on release 4 for my team project "Inari."
